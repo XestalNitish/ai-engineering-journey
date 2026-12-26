@@ -1,0 +1,14 @@
+{
+    "model": "spark2.6",
+    "status": "success",
+    "usage": {
+        "prompt_tokens": 100,
+        "completion_tokens": 200
+    },
+    "user": {
+        "id": 775390,
+        "name": "nitish kumar",
+        "age": 21,
+        "mobile": 9876543210
+    }
+}
