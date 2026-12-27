@@ -1,0 +1,22 @@
+[
+    {
+        "url": "https://api.github.com",
+        "status_code": 200,
+        "latency": 269.48
+    },
+    {
+        "url": "https://huggingface.co",
+        "status_code": 200,
+        "latency": 459.48
+    },
+    {
+        "url": "https://www.google.com",
+        "status_code": 200,
+        "latency": 453.03
+    },
+    {
+        "url": "https://pypi.org",
+        "status_code": 200,
+        "latency": 393.67
+    }
+]
